@@ -10,7 +10,7 @@
 3.lyze
 "aha"
 Bla bla bla ` I remember it used to be som much fun back than... ` 
-Markdown creates blockquotes email-style by prefixing each line with the >. This looks best if you decide to hard-wrap text and prefix each line with a > character, but Markdown supports just putting > before your paragraph.
+> prva veta a >  druha veta 
 ### And just some random text. 
 * [ ] lorem
 * [x] ipsum
