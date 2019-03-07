@@ -15,3 +15,10 @@ Bla bla bla ` I remember it used to be som much fun back than... `
 * [ ] lorem
 * [x] ipsum
 For this and many more click 👍 : [AutomationShield](https://github.com/gergelytakacs/AutomationShield/issues/94)
+{| class="wi
+! Header 
+! Header 
+! Header
+|-
+| cell 1 ||cell2 || cell3
+}
