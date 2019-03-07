@@ -22,5 +22,5 @@ For this and many more click 👍 : [AutomationShield](https://github.com/gergel
 | Content Cell  | Content Cell  |
 
 
-[link text](LukasVadovic/bakalarka.pdf "pdfko")
+[Pdf](LukasVadovic/bakalarka.pdf "pdfko")
 ***
