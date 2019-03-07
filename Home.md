@@ -16,4 +16,8 @@ Bla bla bla ` I remember it used to be som much fun back than... `
 * [x] ipsum
 For this and many more click 👍 : [AutomationShield](https://github.com/gergelytakacs/AutomationShield/issues/94)
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 ***
