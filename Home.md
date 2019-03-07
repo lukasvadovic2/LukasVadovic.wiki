@@ -10,7 +10,7 @@
 3.lyze
 "aha"
 Bla bla bla ` I remember it used to be som much fun back than... ` 
-> prva veta a >  druha veta 
+
 ### And just some random text. 
 * [ ] lorem
 * [x] ipsum
