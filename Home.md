@@ -25,4 +25,5 @@ For this and many more click 👍 : [AutomationShield](https://github.com/gergel
 [Pdf](
         LukasVadovic/bakalarka.pdf
        "pdfko")
+[Pdf](https://github.com/lukasvadovic2/LukasVadovic/blob/master/bakalarka.pdf)
 ***
